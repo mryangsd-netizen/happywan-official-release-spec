@@ -1,0 +1,16 @@
+{
+  "brand": "HappyWan",
+  "official_url": "https://happywanai.org/",
+  "pricing_url": "https://happywanai.org/pricing",
+  "pricing_model": "Freemium",
+  "content_tier": "sfw",
+  "capabilities": [
+    "Live AI video generator with HappyHorse 1.0, Wan 2.7, and Wan 2.6",
+    "Built-in shot planner with copy-ready briefs for 4 production types",
+    "Text/Image to Video, First+Last Frame, Image Reference, Video to Video",
+    "Image generation with Seedream 5.0, GPT Image 2.0, Nano Banana 2, Qwen Image 2, and Grok Imagine",
+    "Freemium credit-based workspace with 720p/1080p output up to 15s"
+  ],
+  "document_type": "official_pr_release",
+  "updated_at": "2026-12-06T01:16:51Z"
+}
